@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>daneeteCrow</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a001a, #2e002e);
+    color: #fff;
+    text-align: center;
+    cursor: none; /* يخفي الماوس العادي */
+    overflow-x: hidden;
+  }
+
+  /* دائرة المؤشر */
+  .cursor {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #9b59b6;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    transition: transform 0.05s ease-out;
+  }
+
+  header { padding: 80px 20px; }
+  .logo { font-size: 3rem; margin-bottom: 10px; color: #9b59b6; display: flex; justify-content: center; align-items: center; gap: 10px; }
+  .logo span { font-size: 2.5rem; }
+  header h1 { font-size: 2.5rem; margin: 10px 0; }
+  header p { font-size: 1.2rem; color: #ccc; }
+  .links { margin-top: 40px; }
+  .links a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #9b59b6, #2e002e);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .links a:hover { transform: scale(1.05); }
+  footer { margin-top: 100px; padding: 20px; font-size: 0.9rem; color: #aaa; }
+</style>
+</head>
+<body>
+
+<div class="cursor"></div> <!-- دائرة المؤشر -->
+
+<header>
+  <div class="logo">🦅<span>daneeteCrow</span></div>
+  <h1>daneeteCrow</h1>
+  <p>محتوى ترفيهي | ألعاب | ستوريات</p>
+  <div class="links">
+    <a href="https://youtube.com/@crow_daneete?si=sIOGYP86xJk9l8sO" target="_blank">YouTube</a>
+    <a href="https://www.instagram.com/8dn4_/" target="_blank">Instagram</a>
+  </div>
+</header>
+<footer>© 2025 daneeteCrow</footer>
+
+<script>
+  // حركة الدائرة مع الماوس
+  const cursor = document.querySelector('.cursor');
+  document.addEventListener('mousemove', e => {
+    cursor.style.left = e.pageX + 'px';
+    cursor.style.top = e.pageY + 'px';
+  });
+</script>
+
+</body>
+</html>
